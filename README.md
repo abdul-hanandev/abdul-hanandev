@@ -8,9 +8,9 @@
 
 **Software products · Full-stack engineering · AI & automation**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Work-172554?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdulhanandev.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-hanandev/)
 [![Hantalyze](https://img.shields.io/badge/Hantalyze-Website-172554?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hantalyze.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdul-hanandev?tab=repositories)
 
 </div>
 
@@ -99,7 +99,7 @@ I co-founded Hantalyze with Umar Azam and serve as CEO, combining business and p
 
 ## Connect
 
-For engineering discussions, professional opportunities and technology collaborations, connect with me on [LinkedIn](https://www.linkedin.com/in/abdul-hanandev/) or email [hanan@hantalyze.com](mailto:hanan@hantalyze.com). For business inquiries, visit [Hantalyze](https://hantalyze.com/contact).
+Explore my work and case studies on [abdulhanandev.com](https://abdulhanandev.com/). For engineering discussions, professional opportunities and technology collaborations, connect with me on [LinkedIn](https://www.linkedin.com/in/abdul-hanandev/) or email [hanan@hantalyze.com](mailto:hanan@hantalyze.com). For business inquiries, visit [Hantalyze](https://hantalyze.com/contact).
 
 <div align="center">
 
