@@ -4,7 +4,7 @@
 
 # Abdul Hanan
 
-### Co-Founder & CEO at Hantalyze · Software Engineer
+### Co-Founder & CEO at Hantalyze · Software Engineer & Developer
 
 **Software products · Full-stack engineering · AI & automation**
 
@@ -18,7 +18,7 @@
 
 ## About me
 
-I'm **Abdul Hanan**, a software engineer, technical entrepreneur and **Co-Founder & CEO of [Hantalyze](https://hantalyze.com)**, based in Pakistan. I combine product direction with hands-on engineering to build software products, backend APIs, data-driven systems and practical AI-enabled automation.
+I'm **Abdul Hanan** (abdulhanandev), a software engineer, developer, technical entrepreneur and **Co-Founder & CEO of [Hantalyze](https://hantalyze.com)**, based in Pakistan. I combine product direction with hands-on engineering to build software products, backend APIs, data-driven systems and practical AI-enabled automation.
 
 My engineering focus is maintainable architecture, reliable application workflows, relational databases and real-time systems.
 
